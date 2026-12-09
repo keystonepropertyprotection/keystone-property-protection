@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keystone Property Protection Services provides property posting, access-point inspections, photo documentation, and recurring maintenance in Beaver County, Pennsylvania and surrounding areas.">
+  <title>Keystone Property Protection Services | Property Posting & Documentation</title>
+  <style>
+    :root {
+      --forest: #183d32;
+      --forest2: #254f40;
+      --gold: #b18a45;
+      --cream: #f4f0e6;
+      --ink: #202723;
+      --muted: #65716a;
+      --white: #fff;
+      --line: #d9ded8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+    a { color: inherit; }
+    .topbar { background: var(--forest); color: var(--cream); padding: 10px 6%; font-size: .88rem; letter-spacing: .04em; }
+    header { background: var(--cream); border-bottom: 1px solid var(--line); }
+    .nav { max-width: 1180px; margin: auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .mark { width: 54px; height: 54px; background: var(--forest); color: var(--gold); display: grid; place-items: center; clip-path: polygon(10% 0,90% 0,100% 100%,0 100%); font-weight: 800; font-size: 1.55rem; }
+    .brand strong { display: block; color: var(--forest); font-size: 1.05rem; letter-spacing: .07em; line-height: 1.2; }
+    .brand small { color: var(--muted); letter-spacing: .12em; font-size: .68rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; }
+    nav a { text-decoration: none; font-size: .92rem; font-weight: 700; color: var(--forest); }
+    nav a:hover { color: var(--gold); }
+    .hero { background: linear-gradient(115deg, rgba(15,42,34,.96), rgba(24,61,50,.86)), radial-gradient(circle at 80% 20%, #71836e, #183d32); color: var(--cream); padding: 92px 24px 100px; }
+    .hero-inner { max-width: 1180px; margin: auto; }
+    .eyebrow { color: #d6b879; text-transform: uppercase; letter-spacing: .18em; font-size: .78rem; font-weight: 700; }
+    h1 { max-width: 800px; font-size: clamp(2.4rem, 5vw, 4.7rem); line-height: 1.04; margin: 18px 0; letter-spacing: -.035em; }
+    .hero p { max-width: 700px; font-size: 1.15rem; color: #e8e8df; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .btn { display: inline-block; padding: 13px 21px; text-decoration: none; font-weight: 700; border-radius: 3px; }
+    .btn-gold { background: var(--gold); color: #17271f; }
+    .btn-outline { border: 1px solid #e8e8df; color: var(--cream); }
+    .wrap { max-width: 1180px; margin: auto; padding: 76px 24px; }
+    .section-label { color: var(--gold); font-weight: 800; letter-spacing: .15em; text-transform: uppercase; font-size: .75rem; }
+    h2 { color: var(--forest); font-size: clamp(1.9rem, 3vw, 2.8rem); line-height: 1.15; margin: 10px 0 18px; }
+    .intro { max-width: 760px; color: var(--muted); font-size: 1.08rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+    .service { border: 1px solid var(--line); padding: 25px; background: #fff; border-top: 4px solid var(--forest); }
+    .service .num { color: var(--gold); font-weight: 800; letter-spacing: .12em; font-size: .78rem; }
+    .service h3 { color: var(--forest); margin: 9px 0; font-size: 1.2rem; }
+    .service p { color: var(--muted); margin: 0; }
+    .band { background: var(--cream); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 32px; }
+    .step { border-left: 3px solid var(--gold); padding: 4px 0 4px 17px; }
+    .step strong { display: block; color: var(--forest); margin-bottom: 6px; }
+    .step span { color: var(--muted); font-size: .94rem; }
+    .two-col { display: grid; grid-template-columns: 1.1fr .9fr; gap: 55px; align-items: center; }
+    .feature-panel { background: var(--forest); color: var(--cream); padding: 34px; }
+    .feature-panel h3 { color: #e0c28a; margin-top: 0; font-size: 1.35rem; }
+    .feature-panel ul { padding-left: 20px; margin-bottom: 0; }
+    .feature-panel li { margin: 9px 0; }
+    .notice { background: #f7f7f3; border-left: 4px solid var(--gold); padding: 18px 20px; color: var(--muted); font-size: .92rem; margin-top: 28px; }
+    .contact { background: var(--forest); color: var(--cream); }
+    .contact h2 { color: var(--cream); }
+    .contact .intro { color: #d9e0d9; }
+    .contact-card { margin-top: 28px; padding: 26px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2); max-width: 700px; }
+    .contact-card a { color: #e0c28a; font-weight: 700; }
+    footer { background: #112b23; color: #cbd4cc; padding: 25px 24px; font-size: .82rem; }
+    footer .foot { max-width: 1180px; margin: auto; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .grid { grid-template-columns: 1fr 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .two-col { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 540px) {
+      .grid, .steps { grid-template-columns: 1fr; }
+      .hero { padding: 68px 20px 76px; }
+      nav { gap: 14px; }
+      .wrap { padding: 56px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">BEAVER COUNTY, PENNSYLVANIA &nbsp; | &nbsp; RESIDENTIAL • COMMERCIAL • VACANT LAND</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="Keystone Property Protection Services home">
+        <span class="mark">K</span>
+        <span><strong>KEYSTONE</strong><small>PROPERTY PROTECTION SERVICES</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#process">Our Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Property Posting • Documentation • Maintenance</div>
+        <h1>Protecting your property. Documenting every detail.</h1>
+        <p>Practical property-posting and documentation services for landowners, property managers, and developers who want clear, consistent notice and a dependable record of completed work.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#contact">Request Information</a>
+          <a class="btn btn-outline" href="#services">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="services">
+      <div class="section-label">What we do</div>
+      <h2>Property care with a documented approach.</h2>
+      <p class="intro">From wooded acreage to commercial parcels, Keystone helps property owners organize posting work, review agreed access points, and maintain useful visual records.</p>
+      <div class="grid">
+        <article class="service"><div class="num">01 / ASSESS</div><h3>Property Assessments</h3><p>Walkthroughs and site reviews based on the owner's instructions and available property information.</p></article>
+        <article class="service"><div class="num">02 / POST</div><h3>Sign Installation</h3><p>Install owner-authorized private-property and no-trespassing signs at agreed locations.</p></article>
+        <article class="service"><div class="num">03 / MARK</div><h3>Purple Paint Markings</h3><p>Apply markings where permitted, following applicable Pennsylvania requirements and confirmed work instructions.</p></article>
+        <article class="service"><div class="num">04 / INSPECT</div><h3>Access-Point Checks</h3><p>Review agreed entrances, gates, trails, driveways, and other access points for visible posting conditions.</p></article>
+        <article class="service"><div class="num">05 / DOCUMENT</div><h3>Photo & Location Records</h3><p>Capture photographs and phone-based location notes to document agreed work. These records are not survey-grade measurements.</p></article>
+        <article class="service"><div class="num">06 / MAINTAIN</div><h3>Recurring Maintenance</h3><p>Scheduled visual checks, sign replacement, and authorized re-marking to help keep posting in serviceable condition.</p></article>
+      </div>
+    </section>
+
+    <section class="band" id="process">
+      <div class="wrap">
+        <div class="section-label">A straightforward process</div>
+        <h2>From first conversation to completion report.</h2>
+        <div class="steps">
+          <div class="step"><strong>1. Discuss the property</strong><span>We learn about the parcel, your goals, access, and the work you have in mind.</span></div>
+          <div class="step"><strong>2. Confirm the scope</strong><span>You provide authorization and reliable boundary information for the agreed work area.</span></div>
+          <div class="step"><strong>3. Complete the work</strong><span>We perform the approved posting or inspection tasks and record relevant observations.</span></div>
+          <div class="step"><strong>4. Deliver documentation</strong><span>You receive a work summary with photographs, location notes, and any exceptions.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="two-col">
+        <div>
+          <div class="section-label">Who we serve</div>
+          <h2>For the people responsible for the land.</h2>
+          <p class="intro">Keystone is being developed to serve residential landowners, farmers, hunting-property owners, absentee owners, real-estate investors, commercial property managers, and developers throughout Beaver County and nearby communities.</p>
+          <p class="intro">Whether you manage one wooded parcel or multiple properties, the goal is the same: clearly defined work, consistent posting practices, and useful documentation you can keep on file.</p>
+        </div>
+        <aside class="feature-panel">
+          <h3>Our operating principles</h3>
+          <ul>
+            <li>Work only with property-owner authorization.</li>
+            <li>Use owner-provided or professionally verified boundary information.</li>
+            <li>Document completed work and identify inaccessible areas.</li>
+            <li>Recommend a licensed surveyor when boundary locations are uncertain.</li>
+            <li>Keep the service focused on posting, inspection, and documentation.</li>
+          </ul>
+        </aside>
+      </div>
+      <div class="notice"><strong>Important scope note:</strong> Keystone does not provide land surveying, boundary certification, legal advice, law-enforcement, security, eviction, or trespass-investigation services. Phone-based GPS notes are for documentation only and are not survey-grade boundary data. All work is subject to owner authorization, site conditions, and applicable law.</div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-label">Start a conversation</div>
+        <h2>Tell us about your property.</h2>
+        <p class="intro">Interested in property posting, an access-point review, or recurring maintenance? Reach out with the general location of the property and the type of help you are considering. We can discuss whether the service may be a fit.</p>
+        <div class="contact-card">
+          <p><strong>Keystone Property Protection Services</strong></p>
+          <p>Email: <a href="mailto:keystonepropertyprotection@gmail.com">keystonepropertyprotection@gmail.com</a></p>
+          <p>Phone: YOUR-BUSINESS-PHONE</p>
+          <p><small>Replace the email and phone placeholders before publishing this website.</small></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <span>© <span id="year">2026</span> Keystone Property Protection Services. All rights reserved.</span>
+      <span>Beaver County, Pennsylvania & surrounding areas</span>
+    </div>
+  </footer>
+</body>
+</html>
