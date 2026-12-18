@@ -23,8 +23,21 @@
     .topbar { background: var(--forest); color: var(--cream); padding: 10px 6%; font-size: .88rem; letter-spacing: .04em; }
     header { background: var(--cream); border-bottom: 1px solid var(--line); }
     .nav { max-width: 1180px; margin: auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
-    .mark { width: 54px; height: 54px; background: var(--forest); color: var(--gold); display: grid; place-items: center; clip-path: polygon(10% 0,90% 0,100% 100%,0 100%); font-weight: 800; font-size: 1.55rem; }
+    .brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+    100%); font-weight: 800; font-size: 1.55rem; }
     .brand strong { display: block; color: var(--forest); font-size: 1.05rem; letter-spacing: .07em; line-height: 1.2; }
     .brand small { color: var(--muted); letter-spacing: .12em; font-size: .68rem; }
     nav { display: flex; flex-wrap: wrap; gap: 22px; }
@@ -82,20 +95,23 @@
 </head>
 <body>
   <div class="topbar">BEAVER COUNTY, PENNSYLVANIA &nbsp; | &nbsp; RESIDENTIAL • COMMERCIAL • VACANT LAND</div>
-  <header>
-    <div class="nav">
-      <a class="brand" href="#home" aria-label="Keystone Property Protection Services home">
-        <span class="mark">K</span>
-        <span><strong>KEYSTONE</strong><small>PROPERTY PROTECTION SERVICES</small></span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#process">Our Process</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home" aria-label="Keystone Property Protection Services home">
+      <img src="keystone-logo.webp" alt="Keystone Property Protection Services logo" class="brand-logo">
+      <span>
+        <strong>KEYSTONE</strong>
+        <small>PROPERTY PROTECTION SERVICES</small>
+      </span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#process">Our Process</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
   <main>
     <section class="hero" id="home">
